@@ -1,7 +1,6 @@
 # MSAS: Maritime Security Analytics Software (prototype)
 
 ![CI](https://github.com/aryaa183/msas-coastal-surveillance/actions/workflows/ci.yml/badge.svg)
-![Deploy](https://110himanshupatil.github.io/msas-coastal-surveillance/)
 
 **Live dashboard:** https://aryaa183.github.io/msas-coastal-surveillance/   
 https://110himanshupatil.github.io/msas-coastal-surveillance/
